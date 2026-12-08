@@ -1,0 +1,12 @@
+
+name: imvex-azure-env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - azureml-inference-server-http
+      - torch==2.1.2
+      - torchvision==0.16.2
+      - pillow
